@@ -52,11 +52,6 @@ export default function Home() {
                 I&apos;m also comfortable working across the full stack,
                 including backend development.
               </p>
-              <p className="mb-2">
-                Currently seeking an Intermediate Software Developer role within
-                a dynamic, growth-oriented team where I can contribute to
-                impactful software solutions.
-              </p>
               <Link
                 className={`${buttonVariants({
                   variant: "default",
